@@ -1,0 +1,51 @@
+PING
+```graphql
+query TestPing {
+  ping(address: "8.8.8.8", count: 4) {
+    address
+    minRtt
+    avgRtt
+    maxRtt
+    rtts
+    packetsSent
+    packetsReceived
+    packetLoss
+    jitter
+    isAlive
+  }
+}
+
+TRACEROUTE
+graphql
+query TestTraceroute {
+  traceroute(address: "8.8.8.8") {
+    address
+    minRtt
+    avgRtt
+    maxRtt
+    rtts
+    packetsSent
+    packetsReceived
+    packetLoss
+    jitter
+    isAlive
+  }
+}
+
+RESOLVE
+graphql
+query TestResolve {
+  resolve(address: "google.com") {
+    address
+    minRtt
+    avgRtt
+    maxRtt
+    rtts
+    packetsSent
+    packetsReceived
+    packetLoss
+    jitter
+    isAlive
+  }
+}
+
